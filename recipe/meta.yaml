@@ -3,7 +3,7 @@
 
 package:
   name: r-modeldata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2fcbeed69c1642a4c3919c8d93ddeead6edeee642ba4cf8b1eaf6afc63fa6d14
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
